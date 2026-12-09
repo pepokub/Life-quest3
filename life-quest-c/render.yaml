@@ -1,6 +1,0 @@
-# Render.com blueprint: New > Blueprint, pick this repo, Apply.
-services:
-  - type: web
-    name: life-quest
-    runtime: docker
-    plan: free
